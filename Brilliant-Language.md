@@ -6,7 +6,11 @@ Brilliant Language has:
 * Pointers
 
 # Macros
+```
+someMacro (param1 param2 param3) {
 
+}
+```
 
 # Procedures
 
