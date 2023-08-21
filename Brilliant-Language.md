@@ -7,7 +7,7 @@ Brilliant Language has:
 
 # Macros
 ```
-someMacro (param1 param2 param3) {
+@someMacro (param1 param2 param3) {
 
 }
 ```
