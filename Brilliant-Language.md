@@ -1,12 +1,24 @@
-Simple language inspireted [Fruit Language](https://github.com/helvm/helvm.github.io/wiki/Fruit-Language) and HaPyli
+Simple language inspireted [Fruit Language](https://github.com/helvm/helvm.github.io/wiki/Fruit-Language) and HaPyli.
+
+Brilliant Language has:
+* Macros
+* Procedures
+* Pointers
+
+# Macros
+
+
+# Procedures
+
+
 
 # Basic Syntax
 
 ```
-; someFunction \[param1 param2 param3] {
-  ; result1 (someFunction1 param1)
-  ; result2 (someFunction2 param2)
-  ; result3 (someFunction3 param3)
+; someProcedure \[param1 param2 param3] {
+  ; result1 `someProcedure1 [param1]
+  ; result2 `someProcedure2 [param2]
+  ; result3 `someProcedure3 [param3]
   [result1 result2 result3]
 }
 ```
@@ -14,16 +26,16 @@ Simple language inspireted [Fruit Language](https://github.com/helvm/helvm.githu
 ## Definition
 
 ``` 
-; 
+; nameOfDefiniotion bodyOfDefiniotion
 ```
 
 ## Abstraction
 ```
-\[a b c] (a b c)
+\[param1 param2 param3] bodyOfAbstraction
 ```
 ## Application
 ```
-(fun arg)
+(fun arg1 arg2 arg3)
 ```
 ## Grouping
 ```
@@ -37,6 +49,11 @@ Simple language inspireted [Fruit Language](https://github.com/helvm/helvm.githu
 ## TemList on Stack
 ```
 [val1 val1 val1]
+```
+
+Simple swap
+```
+; [a b] [b a] 
 ```
 
 # Heap and pointers
