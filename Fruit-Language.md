@@ -48,7 +48,7 @@ Desugared
 ```
 1. `;` is `T` combinator
 
-### NilList (or Stack)
+## NilList (or Stack)
 List with nil in end. But maybe better name is `Stack`.
 Lists are lazy because in Pure Functional Fruit everything is lazy.
 ```
