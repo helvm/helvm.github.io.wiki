@@ -121,3 +121,9 @@ For libraries we need one hack. Library (a separate file with functions) must en
 _
 ```
 
+We use also one special char `~`
+```
+~ true  (\x \y x)
+~ false (\x \y y)
+```
+
