@@ -3,7 +3,7 @@
 ~0 \f \x x
 ~succ \n \f \x n f x
 #~plus \m \ n \f \x m f (n f x)
-~plus \m \n m SUCC n
+~plus \m \n m succ n
 #~mult \m \n \f m (n f)
 ~mult \m \n m (plus n) 0
 ~pow \b \e e b
