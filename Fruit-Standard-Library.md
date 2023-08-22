@@ -1,17 +1,52 @@
+# Arithmetic
 ```
-~ true (\x \y x)
-~ false(\x \y y)
+~0 \f \x x
+~succ \n \f \x n f x
+#~plus \m \ n \f \x m f (n f x)
+~plus \m \n m SUCC n
+#~mult \m \n \f m (n f)
+~mult \m \n m (plus n) 0
+~pow \b \e e b
+#~pred \n \f \x n (\g \h h (g f)) (\u x) (\u u)
+~pred \n first (n fi (pair 0 0)).
+~sub \m \n n pred m
+```
 
-~ 0 (\f \x x)
-~ succ  (\n \f \x (n f x))
-~ : succ
-~ + (\n \f \x (n f x))
-~ * (\m \n (m (+ n) 0)
-~ ^ (\b \e (e b))
-~ ; (\x \f (f x)) 
-~ pred (\n \f \x (n (\g\h h (g f)) (\u x) (\u u)))
-~ - (\m \n (n PRED m))
-~ & (\p \q (p q p))
-~ | (\p \q (p p q))
-~ ! (\p \a \b (p b a))
+# Logic
 ```
+~true \x \y x
+~false \x \y y
+
+~not \x x false true
+~and \x \y x y false
+~or \x \y x true y
+
+~if \p \a \b p a b
+```
+
+# Structures
+```
+~pair \x \y \f f x y
+~first \p p true
+~second \p p false
+~nil \x true
+~null \p p (\x \y false)
+~fi \x pair (second x) (succ (second x))
+```
+
+# Recursion
+```
+~fix \g (\x g (x x)) (\x g (x x))
+```
+# Combinators
+```
+~I \x x
+~S \x \y \z x z (y z)
+~K \x \y x
+~B \x \y \z x (y z)
+~C \x \y \z x z y
+~W \x \y x y y
+~omega \x x x
+~omega2 omega omega
+```
+
