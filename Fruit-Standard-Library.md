@@ -9,6 +9,7 @@
 ~pow \b \e e b
 #~pred \n \f \x n (\g \h h (g f)) (\u x) (\u u)
 ~pred \n first (n fi (pair 0 0)).
+#~pred \n n (\g \k ISZERO (g 1) k (PLUS (g k) 1)) (\v 0) 0
 ~sub \m \n n pred m
 ```
 
@@ -22,6 +23,8 @@
 ~or \x \y x true y
 
 ~if \p \a \b p a b
+~iszero \n n (\x false) true
+~leq \m \n iszero (sub m n)
 ```
 
 # Structures
