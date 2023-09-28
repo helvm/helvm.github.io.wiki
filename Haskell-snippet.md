@@ -56,13 +56,14 @@ main :: IO()
 main = mapM_ putStrLn $ map fizz [1..100]
 ```
 
-# Fibonacci - Naive
+# Fibonacci
+## Naive
 ```haskell
 fib 0 = 0
 fib 1 = 1
 fib n = fib (n-1) + fib (n-2)
 ```
-# Fibonacci
+## Normal
 ```haskell
 fibs = map fst $ iterate (\(a,b) -> (b,a+b)) (0,1)
 ```
