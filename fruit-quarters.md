@@ -1,9 +1,9 @@
 Where are my fruit quarters?
 I do not remember!
 
-# fruit quarters
+# Fruit Quarters
 - Full Haskell
-- Reduced Haskell
-- Unificed ???
-- Instruction??
-- Term ???
+- Reduced Haskell - inly if and let? but wwith type? maybe it is Typed Lambda?
+- Untyped Lamda
+- Instruction SKI
+- Term 
